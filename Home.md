@@ -14,5 +14,5 @@
      - PR 올린 다음날 자정 전까지 (23:59)
 - **merge 규칙**
    - 팀원 1명이 approve 한 후 merge
-   - squash merge
+   - merge commit
 
