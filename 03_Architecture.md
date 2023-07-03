@@ -5,6 +5,7 @@
 │   ├── NotFoundPage.tsx
 │   └── PostDetailPage.tsx
 ├── components
+│    └── common
 │    └── Button     
 │        └── index.tsx
 │        └── Button.stories.tsx
