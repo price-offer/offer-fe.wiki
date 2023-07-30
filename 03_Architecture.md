@@ -49,7 +49,7 @@
    - storybook v6
 - utils/hooks
    - React Testing Library
-   - Vitest
+   - Jest
 - pages
    - E2E
 
@@ -70,3 +70,8 @@
 |------|---|---|
 |Components|PascalCase|- Button/index.tsx|
 |Stories|PascalCase|- Button/Button.stories.tsx|
+
+## ⚙️ Extension
+
+- `e2e` : .spec.ts
+- `unit` : .test.ts
